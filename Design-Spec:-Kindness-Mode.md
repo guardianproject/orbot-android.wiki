@@ -7,7 +7,11 @@ Requirements:
 - The user is not running Tor over a bridge
 
 If yes, display **km_onboard** in the app and send nudge notifications.
-If no, display **km_ineligible** in the app.
+
+If no, display **km_ineligible-config** in the app.
+
+If no (bc of wifi network), display **km_ineligible-wifi** in the app.
+
 
 ## Notification Nudges
 A. Send **notification A** when ...
