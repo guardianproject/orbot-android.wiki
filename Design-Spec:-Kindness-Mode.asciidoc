@@ -1,4 +1,4 @@
-# Onboarding People to Kindness Mode
+****# Onboarding People to Kindness Mode
 
 ## Eligibility
 First check to see if the user can be a snowflake proxy.
